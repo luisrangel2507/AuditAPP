@@ -1,5 +1,5 @@
 /* LPApp – service worker: avisos push + uso sin señal (guarda lo ya visitado) */
-const STATIC = 'lpa-static-v1', PAGES = 'lpa-pages-v1', API = 'lpa-api-v1';
+const STATIC = 'lpa-static-v2', PAGES = 'lpa-pages-v2', API = 'lpa-api-v2'; // v2: borra páginas guardadas (app cerrada)
 const API_OK = [/^\/api\/audits\/\d+$/, /^\/api\/my$/, /^\/api\/week/, /^\/api\/auth\/me$/];
 
 self.addEventListener('install', () => self.skipWaiting());
