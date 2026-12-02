@@ -1,3 +1,5 @@
+> **LPApp está cerrada.** Ahora las auditorías de proceso se realizarán en LPApp en la IA de Mitchell. Todas las páginas muestran este aviso y nadie puede entrar (ver `middleware.js`). Para reabrirla, revertir el commit "Cerrar LPApp".
+
 # LPApp – Layered Process Audit (Mitchell Plastics)
 
 PWA móvil (Next.js 14 + PostgreSQL) para ejecutar LPAs desde el teléfono. Basada en el módulo LPA de QualityShield
